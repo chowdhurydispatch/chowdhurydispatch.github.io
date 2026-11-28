@@ -2,7 +2,7 @@
 
 Professional truck dispatching support for owner-operators and trucking companies in the United States, focused on Dry Van and Reefer.
 
-**Website:** https://chowdhurydispatch.github.io
+**Website:**√ https://chowdhurydispatch.github.io
 
 ## About
 
