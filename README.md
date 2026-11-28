@@ -6,7 +6,8 @@ Professional truck dispatching support for owner-operators and trucking companie
 
 ## About
 
-Professional truck dispatching support for Dry Van & Reefer carriers
+
+CHOWDHURY DISPATCH provides professional truck dispatching support for owner-operators and trucking companies in the United States. Our services focus on load searching, route coordination, broker communication, and day-to-day dispatch support. We aim to provide reliable communication and organized service to help carriers manage their operations efficiently
 
 ## Services
 - Load searching for Dry Van and Reefer freight
